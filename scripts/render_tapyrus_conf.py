@@ -49,8 +49,8 @@ class TapyrusConfRenderer:
     No `bind=` either: a bind from the config file makes tapyrusd listen even
     with -connect (an explicit bind means "listen on it"), which would turn core-7,
     the one node that must never listen (-connect, no -listen), into a listener the
-    seeder reports. Without it every node still listens on the default 0.0.0.0 and
-    only -connect switches listening off, as core-7's args rely on.
+    seeder reports. Without a bind, every node listens on all interfaces by default,
+    and only -connect switches listening off, as core-7's args rely on.
     """
 
     def __init__(self, network_id):
